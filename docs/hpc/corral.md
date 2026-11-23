@@ -103,19 +103,19 @@ The `scp` utility has many options and allows you to provide many defaults and o
 If you are performing computational and analysis tasks on Lonestar6, and those tasks are I/O intensive, you may achieve improved performance by "staging" data to the Lonestar6 `$WORK` or `$SCRATCH` file systems before running a compute task. This is due to the use of the high-performance network of Lonestar6 for access to `$WORK` and `$SCRATCH`, as opposed to the slightly slower TCP/IP network used for access to Corral. The simplest way to stage a file is to copy it to your `$SCRATCH` directory before you submit your job:
 
 ``` cmd-line
-login1$ cp /corral-repl/utexas/myproject/myfile $SCRATCH/job_directory/
+login1$ cp /corral/utexas/myproject/myfile $SCRATCH/job_directory/
 ```
 
 The above example stages a single file. If you wish to stage a whole directory instead, use the `-r` switch to cp:
 
 ``` cmd-line
-login1$ cp -r /corral-repl/utexas/myproject/job_directory $SCRATCH/
+login1$ cp -r /corral/utexas/myproject/job_directory $SCRATCH/
 ```
 
 When the job is completed, you may wish to copy the output data back to Corral:
 
 ``` cmd-line
-login1$ cp -r $SCRATCH/job_directory/output_files /corral-repl/utexas/myproject/job_directory
+login1$ cp -r $SCRATCH/job_directory/output_files /corral/utexas/myproject/job_directory
 ```
 
 You can also include these staging commands as part of your job script itself; however, if you do so, be sure to account for the time required to copy data in your requested job time.
