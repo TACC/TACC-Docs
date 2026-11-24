@@ -1,5 +1,5 @@
 # NAMD at TACC
-*Last update: November 17, 2026*
+*Last update: November 24, 2026*
 
 <!-- ![NAMD logo](../imgs/namd-logo.png){ .align-right width="300" } -->
 <img src="../imgs/namd-logo.png" width="300" alt="NAMD logo" class="align-right">
@@ -92,7 +92,7 @@ Job script for Stampede3's Sapphire nodes: 4 tasks per node.
 #SBATCH -p spr                # Queue name
 #SBATCH -t 24:00:00           # Run time (hh:mm:ss) - 24 hours
 
-module load namd/3.0
+module load namd/3.0.2
 ibrun namd3 +ppn 27 \
 			+pemap 2-54:2,58-110:2,3-55:2,59-111:2 \
 			+commap 0,56,1,57 input &> output
@@ -111,7 +111,7 @@ Job script for Stampede3's Sapphire nodes: 8 tasks per node.
 #SBATCH -p spr                # Queue name
 #SBATCH -t 24:00:00           # Run time (hh:mm:ss) - 24 hours
 
-module load namd/3.0
+module load namd/3.0.2
 ibrun namd3 +ppn 13 \
 			+pemap 2-26:2,30-54:2,58-82:2,86-110:2,3-27:2,31-55:2,59-83:2,87-111:2 \
 			+commap 0,28,56,84,1,29,57,85 input &> output
@@ -130,7 +130,7 @@ Job script for Stampede3's Icelake nodes: 4 tasks per node.
 #SBATCH -p icx                # Queue name
 #SBATCH -t 24:00:00           # Run time (hh:mm:ss) - 24 hours
 
-module load namd/3.0
+module load namd/3.0.2
 ibrun namd3 +ppn 19 \
 			+pemap 2-38:2,42-78:2,3-39:2,43-79:2 \
 			+commap 0,40,1,41 input &> output
@@ -149,7 +149,7 @@ Job script for Stampede3's Icelake nodes: 8 tasks per node.
 #SBATCH -p icx                # Queue name
 #SBATCH -t 24:00:00           # Run time (hh:mm:ss) - 24 hours
 
-module load namd/3.0
+module load namd/3.0.2
 ibrun namd3 +ppn 9 \
 			+pemap 2-18:2,22-38:2,42-58:2,62-78:2,3-19:2,23-39:2,43-59:2,63-79:2 \
 			+commap 0,20,40,60,1,21,41,61 input &> output
@@ -162,17 +162,18 @@ Job script for Stampede3's Skylake nodes: 4 tasks per node.
 
 ```job-script
 #!/bin/bash
-#SBATCH -J test               # Job Name
-#SBATCH -o test.o%j
+#SBATCH -J NAMD               # Job Name
+#SBATCH -o namd.out
+#SBATCH -e namd.err
 #SBATCH -N 2                  # Total number of nodes
-#SBATCH -n 8                  # Total number of mpi tasks
-#SBATCH -p skx                # Queue name
-#SBATCH -t 24:00:00           # Run time (hh:mm:ss) - 24 hours
+#SBATCH --ntasks-per-node 4
+#SBATCH -p skx-dev
+#SBATCH -t 00:30:00           # Run time - 30 minutes
 
-module load namd/3.0
-ibrun namd3 +ppn 11 \ 
-			+pemap 2-22:2,26-46:2,3-23:2,27-47:2 \ 
-			+commap 0,24,1,25 input &> output
+module purge
+module reset
+module load namd/3.0.2
+ibrun namd3 +ppn 11 +pemap 2-22:2,26-46:2,3-23:2,27-47:2 +commap 0,24,1,25 input.namd
 ```
 
 ### SKX 8 Tasks per Node
@@ -188,7 +189,7 @@ Job script for Stampede3's Skylake nodes: 8 tasks per node.
 #SBATCH -p skx               # Queue name
 #SBATCH -t 24:00:00          # Run time (hh:mm:ss) - 24 hours
 
-module load namd/3.0
+module load namd/3.0.2
 ibrun namd3 +ppn 5 \
 			+pemap 2-10:2,14-22:2,26-34:2,38-46:2,3-11:2,15-23:2,27-35:2,39-47:2 \
 			+commap 0,12,24,36,1,13,25,37 input &> output
@@ -238,8 +239,8 @@ The following Lonestar6 job script requests 3 GPU nodes. To run the same job on 
 
 ``` job-script
 #!/bin/bash
-#SBATCH -J test   		# Job Name
-#SBATCH -o test.o%j
+#SBATCH -J NAMD   		# Job Name
+#SBATCH -o namd.o%j
 #SBATCH -N 3      		# Total number of nodes
 #SBATCH -n 3      		# Total number of mpi tasks
 #SBATCH -p gpu-a100 		# Queue name
@@ -253,14 +254,15 @@ module load namd_gpu/3.0
 run_namd_gpu input output
 ```
 
+
 ### GPU-resident mode
 
 NAMD3's GPU-resident mode runs only on a single GPU node with a single MPI task. 
 
 ```job-script
    #!/bin/bash
-   #SBATCH -J test  # Job Name
-   #SBATCH -o test.o%j
+   #SBATCH -J NAMD  # Job Name
+   #SBATCH -o namd.o%j
    #SBATCH -N 1   # Total number of nodes
    #SBATCH -n 1   # Total number of mpi tasks
    #SBATCH -p gpu-a100 # Queue name
