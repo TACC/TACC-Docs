@@ -1,10 +1,12 @@
 # Horizon User Guide 
-*Last update: November 23, 2026*
+*Last update: November 25, 2026*
 
 !!! info 
 	This user guide is a draft in progress.  You may submit feedback via [support ticket](SUBMITTICKET) or [PR]().
 
 ## Notices { #notices }
+
+* Horizon's Globus endpoint will be setup once Horizon is in full production.  Until then, use the standard `scp` utility to transfer data to Horizon. 
 
 * Horizon is now [open to early users](https://tacc.utexas.edu/news/latest-news/2026/11/17/horizon-opens-to-early-users-americas-most-powerful-academic-supercomputer-begins-serving-science/). (11/17/2026)
 
