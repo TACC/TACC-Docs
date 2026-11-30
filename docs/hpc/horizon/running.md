@@ -24,9 +24,11 @@ There are shared queues that allow a user to request one or two GPUs to efficien
 | `gpu-dev`     | Grace Blackwell | 8                     | 2 hrs            | 2 SUs
 | `gpu`         | Grace Blackwell | 64                    | 48 hrs           | 2 SUs
 | `gpu-large`   | Grace Blackwell | 256                   | 48 hrs           | 2 SUs
+<!-- 
 | `cpu-dev`     | Vera Vera       | 32                    | 2 hrs            | 0.3 SUs
 | `cpu`         | Vera Vera       | 256                   | 48 hrs           | 0.3 SUs
 | `cpu-large`   | Vera Vera       | 1024                  | 48 hrs           | 0.3 SUs
+-->
 
 
 {% include 'include/horizon-jobaccounting.md' %}

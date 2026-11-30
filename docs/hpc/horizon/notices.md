@@ -1,12 +1,12 @@
 # Horizon User Guide 
-*Last update: November 25, 2026*
+*Last update: November 30, 2026*
 
 !!! info 
 	This user guide is a draft in progress.  You may submit feedback via [support ticket](SUBMITTICKET) or [PR]().
 
 ## Notices { #notices }
 
-* Horizon's Globus endpoint will be setup once Horizon is in full production.  Until then, use the standard `scp` utility to transfer data to Horizon. 
+* Horizon's Globus endpoint will be set up once Horizon is in full production.  Until then, use the standard `scp` utility to transfer data to Horizon. (11/25/2026)
 
 * Horizon is now [open to early users](https://tacc.utexas.edu/news/latest-news/2026/11/17/horizon-opens-to-early-users-americas-most-powerful-academic-supercomputer-begins-serving-science/). (11/17/2026)
 
@@ -20,7 +20,7 @@ Horizon is a National Science Foundation-funded system that is part of the the L
 
 ### Allocations { #intro-allocations }
 
-Depending on your PI eligibility, you can request allocations through a few methods.
+Depending on your PI eligibility, you can request allocations through a few methods:
 
 * [LCCF Allocations](https://lccf.tacc.utexas.edu/allocations/)
 * [National Artificial Intelligence Research Resource Pilot (NAIRR)](https://nairrpilot.org/)

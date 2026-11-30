@@ -13,7 +13,7 @@ Developed in collaboration with Dell Technologies, NVIDIA, VAST Data, Spectra Lo
 
 ### Grace Blackwell Compute Nodes
 
-Horizon hosts 1,000 Grace Blackwell (GB) nodes. The Grace Blackwell (GB) subsystem consists of nodes using the GB200 NVL4 platform. The NVL4 platform is configured with 4 NVIDIA Blackwell GPUs each with 185 GiB of HBM3 memory and 2 Grace CPUs each with 478 GiB of LPDDR5X memory and 72 cores. 
+Horizon hosts 1,000 Grace Blackwell (GB) nodes. The Grace Blackwell (GB) subsystem consists of nodes using the GB200 NVL4 platform. The NVL4 platform is configured with 4 NVIDIA Blackwell GPUs each with 185 GiB of HBM3e memory and 2 Grace CPUs each with 478 GiB of LPDDR5X memory and 72 cores. 
 
 A GB node provides 160 TFlops of FP64 performance and 20 PFlops of FP16 performance for ML workflows. The GB subsystem is housed in 28 racks, each containing 36 GB nodes. These nodes connect via an NVIDIA dual-rail InfiniBand 800 Gb/s fabric to NVIDIA XDR InfiniBand switches using a fully connected two-level fat-tree topology. There are two 800 Gb/s connections per node.
 
