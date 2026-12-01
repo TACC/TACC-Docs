@@ -1,4 +1,4 @@
-# Parallel Computing with MATLAB on the TACC HPC Clusters
+# Parallel Computing with MATLAB at TACC 
 
 This document provides the steps to configure MATLAB to submit jobs to a cluster, retrieve results, and debug errors.
 
@@ -12,7 +12,9 @@ This setup is intended for job submission when you are logged directly into the 
 
 After logging into the cluster, start MATLAB.  On the Home tab, click `Parallel > Discover Clusters…` to discover the profile.
 
-<img>
+<img border="1" src="../imgs/pmatlab-0.png">
+---
+<img border="1" src="../imgs/pmatlab-1.png">
  
  
 Follow the prompts to create a new cluster profile.  Jobs will run across multiple nodes on the cluster rather than on the host machine.
@@ -23,10 +25,10 @@ This setup is intended for job submission when MATLAB is installed on your machi
 
 Start MATLAB and run userpath
 
-```cmd-line
+```matlab
 userpath
 ```
-Download the MATLAB plugin scripts from [here](XXX).  The contents of the ZIP file should be extracted into the folder returned by the call to `userpath`.
+Download the MATLAB plugin scripts from [here](http://www.mathworks.com).  The contents of the ZIP file should be extracted into the folder returned by the call to `userpath`.
 
 Create a new cluster profile
 
@@ -260,8 +262,10 @@ The job now runs in 4.73 seconds using eight workers. Run code with different nu
 
 Alternatively, to retrieve job results via a graphical user interface, use the Job Monitor (Parallel > Monitor Jobs).
  
-<img>
-<img>
+<img border="1" src="../imgs/pmatlab-2.png">
+---
+<img border="1" src="../imgs/pmatlab-3.png">
+ 
  
 ## Debugging
 
@@ -292,7 +296,6 @@ ans =
 | Function | Description |Notes
 | --       | --          | --
 | clusterPartitionNames	 | Lists cluster partition names	
-
 | fixConnection	| Reestablishes cluster connection (e.g., after reconnection of VPN)	| Applicable only to Desktop
 | seff	| Displays Slurm statistics related to the efficiency of resource usage by the job	
 | willRun	| Explains why job is queued	
@@ -301,10 +304,8 @@ ans =
 
 To learn more about the MATLAB Parallel Computing Toolbox, check out these resources:
 
-* Parallel Computing Overview
-* Parallel Computing Documentation
-* Parallel Computing Coding Examples
-* Parallel Computing Tutorials
-* Parallel Computing Videos
-* Parallel Computing Webinars
+* [Parallel Computing Overview](https://www.mathworks.com/products/parallel-computing.html)
+* [Parallel Computing Documentation](https://www.mathworks.com/help/parallel-computing/index.html)
+* [Parallel Computing Coding Examples](https://www.mathworks.com/help/parallel-computing/examples.html)
+* [Parallel Computing Tutorials](https://www.mathworks.com/videos/parallel-computing-hands-on-workshop-1594017972362.html)
 
