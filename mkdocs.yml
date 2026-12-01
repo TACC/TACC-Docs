@@ -85,6 +85,7 @@ nav:
     - LAMMPS: software/lammps.md
     - Lmod: https://lmod.readthedocs.io/en/latest
     - MATLAB: software/matlab.md
+    - MATLAB (parallel) : software/parallelmatlab.md
     - NAMD: software/namd.md
     - OpenFOAM: software/openfoam.md
     - ParaView: software/paraview.md
