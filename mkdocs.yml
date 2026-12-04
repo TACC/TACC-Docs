@@ -73,7 +73,7 @@ nav:
 #    - Containers: aiml/containers.md
 #    - Virtual Environments : aiml/venv.md
   - Software Packages:
-    - ABAQUS : software/abaqus.md
+#   - ABAQUS : software/abaqus.md
     - AlphaFold2 : software/alphafold.md
     - AlphaFold3 : software/alphafold3.md
     - AlphaGenome : software/alphagenome.md
