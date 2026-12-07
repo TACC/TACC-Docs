@@ -6,6 +6,7 @@
 
 ## Notices { #notices }
 
+* Horizon's `/work` file system will be mounted once the system is in full production. (12/07/2026)
 * Horizon's Globus endpoint will be set up once Horizon is in full production.  Until then, use the standard `scp` or `rsync` utilities to transfer data to Horizon. (11/30/2026)
 
 * Horizon is now [open to early users](https://tacc.utexas.edu/news/latest-news/2026/11/17/horizon-opens-to-early-users-americas-most-powerful-academic-supercomputer-begins-serving-science/). (11/17/2026)
