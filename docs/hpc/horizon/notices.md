@@ -1,5 +1,5 @@
 # Horizon User Guide 
-*Last update: November 30, 2026*
+*Last update: December 7, 2026*
 
 !!! info 
 	This user guide is a draft in progress.  You may submit feedback via [support ticket](SUBMITTICKET) or [PR]().

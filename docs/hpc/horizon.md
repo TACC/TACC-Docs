@@ -1,5 +1,5 @@
 # Horizon User Guide 
-*Last update: November 30, 2026*
+*Last update: December 7, 2026*
 
 !!! info 
 	This user guide is a draft in progress.  You may submit feedback via [support ticket](SUBMITTICKET) or [PR]().
@@ -386,12 +386,20 @@ A Grace Blackwell node contains 2 Grace CPUs and 4 Blackwell GPUs. The node is c
 
 There are shared queues that allow a user to request one or two GPUs to efficiently use the system.  In the shared queue, the charge is .5 SUs per GPU.  <!-- Examples submitting to the shared queues are below. -->
 
+<!--
+12/07/2026
+[slindsey@login3 ~]$ <70> qlimits
+-bash: qlimits: command not found
+[slindsey@login3 ~]$ <71> m /usr/local/etc/queue.map
+# horizon  gpu-large:1.0 gpu:1.0 gpu-dev:1.0 systest:1.0
+-->
+
+<!-- | `gpu-shared`  | Grace Blackwell | 3 (Max GPUs per job)  | 48 hrs           | .5 SUs (per GPU-hour) -->
 
 #### Table 5. Production Queues { #table5 }
 
 | Queue Name    | Node Type       | Max Nodes per Job     | Max Job Duration | Charge Rate (per node-hour) 
 | -----         | -----           | -----                 | -----            | -----                       
-| `gpu-shared`  | Grace Blackwell | 3 (Max GPUs per job)  | 48 hrs           | .5 SUs (per GPU-hour)
 | `gpu-dev`     | Grace Blackwell | 8                     | 2 hrs            | 2 SUs
 | `gpu`         | Grace Blackwell | 64                    | 48 hrs           | 2 SUs
 | `gpu-large`   | Grace Blackwell | 256                   | 48 hrs           | 2 SUs
