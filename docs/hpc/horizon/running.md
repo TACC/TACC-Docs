@@ -31,13 +31,14 @@ There are shared queues that allow a user to request one or two GPUs to efficien
 | -----         | -----           | -----                 | -----            | -----                       
 | `gpu-dev`     | Grace Blackwell | 8                     | 2 hrs            | 2 SUs
 | `gpu`         | Grace Blackwell | 64                    | 48 hrs           | 2 SUs
-| `gpu-large`   | Grace Blackwell | 256                   | 48 hrs           | 2 SUs
+| <code>gpu-large<sup>&#42;</sup></code>   | Grace Blackwell | 256                   | 48 hrs           | 2 SUs
 <!-- 
 | `cpu-dev`     | Vera Vera       | 32                    | 2 hrs            | 0.3 SUs
 | `cpu`         | Vera Vera       | 256                   | 48 hrs           | 0.3 SUs
 | `cpu-large`   | Vera Vera       | 1024                  | 48 hrs           | 0.3 SUs
 -->
 
+&#42; Access to the `gpu-large` queue is restricted. To request more nodes than are available in the `gpu` queue, [submit a consulting ticket][SUBMITTICKET] through the TACC User Portal. Include in your request reasonable evidence of your readiness to run under the conditions you're requesting. In most cases this should include your own strong or weak scaling results from Horizon.
 
 {% include 'include/horizon-jobaccounting.md' %}
 

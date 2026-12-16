@@ -1,8 +1,8 @@
 # Horizon User Guide 
-*Last update: December 7, 2026*
+*Last update: December 16, 2026*
 
 !!! info 
-	This user guide is a draft in progress.  You may submit feedback via [support ticket](SUBMITTICKET) or [PR]().
+	This user guide is a draft in progress.  You may submit feedback via [support ticket][SUBMITTICKET] or [GitHub PR](https://github.com/TACC/TACC-Docs/pulls).
 
 ## Notices { #notices }
 
